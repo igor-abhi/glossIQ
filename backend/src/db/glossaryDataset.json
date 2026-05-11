@@ -1,0 +1,1482 @@
+[
+  {
+    "name": "Credit Application",
+    "domain": "Origination",
+    "definition": "Formal loan application submitted by a customer through a dealer for vehicle financing evaluation and approval decision",
+    "table": "origination.Applications",
+    "column": "ApplicationID",
+    "synonyms": [
+      "Loan Application",
+      "Finance Application"
+    ],
+    "acronyms": [
+      "CA"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Application Status",
+    "domain": "Origination",
+    "definition": "Current lifecycle state of a credit application: Submitted, Under Review, Approved, Denied, Funded, Cancelled",
+    "table": "origination.Applications",
+    "column": "ApplicationStatus",
+    "synonyms": [
+      "Application State",
+      "Decision Status"
+    ],
+    "acronyms": [
+      "APPST"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Application State",
+    "domain": "Origination",
+    "definition": "Current lifecycle state of a credit application including submitted, under review, approved, denied, funded, or cancelled outcomes",
+    "table": "origination.Applications",
+    "column": "ApplicationStatus",
+    "synonyms": [
+      "Application Status",
+      "Workflow State"
+    ],
+    "acronyms": [
+      "APPSTATE"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Dealer",
+    "domain": "Origination",
+    "definition": "Auto dealership entity authorized to submit loan applications; includes franchised dealers, used car dealers, and BHPH operators",
+    "table": "origination.Dealers",
+    "column": "DealerID",
+    "synonyms": [
+      "Auto Dealer",
+      "Dealership"
+    ],
+    "acronyms": [
+      "DLR"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Dealer Type",
+    "domain": "Origination",
+    "definition": "Classification of dealership: New (franchised new vehicle), Used (independent used dealer), BHPH (buy-here-pay-here), CPO (certified pre-owned)",
+    "table": "origination.Dealers",
+    "column": "FranchiseType",
+    "synonyms": [
+      "Dealer Classification",
+      "Dealership Type"
+    ],
+    "acronyms": [
+      "DTYPE"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Credit Score",
+    "domain": "Origination",
+    "definition": "FICO credit score (300-850) from credit bureau representing borrower creditworthiness and repayment history",
+    "table": "origination.Applications",
+    "column": "CreditScore",
+    "synonyms": [
+      "FICO Score",
+      "Bureau Score"
+    ],
+    "acronyms": [
+      "CS",
+      "FICO"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Debt-to-Income Ratio",
+    "domain": "Origination",
+    "definition": "Percentage of gross monthly income consumed by total monthly debt obligations including proposed loan payment",
+    "table": "origination.Applications",
+    "column": "DTIRatio",
+    "synonyms": [
+      "DTI Ratio",
+      "Debt Burden Ratio",
+      "Debt to Income Ratio"
+    ],
+    "acronyms": [
+      "DTI"
+    ],
+    "kpiFormula": "(Total Monthly Debt Obligations / Gross Monthly Income) × 100"
+  },
+  {
+    "name": "Co-Applicant",
+    "domain": "Origination",
+    "definition": "Secondary borrower on application sharing full legal liability and responsibility for the loan obligation",
+    "table": "origination.Applications",
+    "column": "CoApplicantID",
+    "synonyms": [
+      "Co-Borrower",
+      "Secondary Applicant",
+      "Co Applicant"
+    ],
+    "acronyms": [
+      "COAPP"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Vehicle VIN",
+    "domain": "Origination",
+    "definition": "Unique 17-character Vehicle Identification Number identifying the collateral asset being financed",
+    "table": "origination.Vehicles",
+    "column": "VIN",
+    "synonyms": [
+      "Vehicle Identification Number",
+      "VIN Number"
+    ],
+    "acronyms": [
+      "VIN"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Vehicle Year",
+    "domain": "Origination",
+    "definition": "Model year of the vehicle serving as collateral for the loan",
+    "table": "origination.Vehicles",
+    "column": "VehicleYear",
+    "synonyms": [
+      "Model Year",
+      "Vehicle Model Year"
+    ],
+    "acronyms": [
+      "VYR"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Down Payment",
+    "domain": "Origination",
+    "definition": "Initial customer cash contribution toward vehicle purchase reducing the amount financed",
+    "table": "origination.Applications",
+    "column": "DownPaymentAmount",
+    "synonyms": [
+      "Cash Down",
+      "Customer Down Payment"
+    ],
+    "acronyms": [
+      "DP"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Trade-In Value",
+    "domain": "Origination",
+    "definition": "Appraised value of customer's existing vehicle accepted as partial payment or credited toward purchase",
+    "table": "origination.Applications",
+    "column": "TradeInValue",
+    "synonyms": [
+      "Trade In Allowance",
+      "Trade Value",
+      "Trade In Value"
+    ],
+    "acronyms": [
+      "TIV"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Requested Loan Amount",
+    "domain": "Origination",
+    "definition": "Total dollar amount of financing requested by applicant on credit application",
+    "table": "origination.Applications",
+    "column": "RequestedAmount",
+    "synonyms": [
+      "Requested Amount",
+      "Applied Loan Amount"
+    ],
+    "acronyms": [
+      "RLA"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Requested Term",
+    "domain": "Origination",
+    "definition": "Desired loan duration in months requested by applicant (typically 24-84 months for auto loans)",
+    "table": "origination.Applications",
+    "column": "RequestedTermMonths",
+    "synonyms": [
+      "Requested Tenor",
+      "Requested Loan Term"
+    ],
+    "acronyms": [
+      "RTM"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Approved Amount",
+    "domain": "Origination",
+    "definition": "Dollar amount of financing approved by underwriting decision, may differ from requested amount",
+    "table": "origination.DecisionDetails",
+    "column": "ApprovedAmount",
+    "synonyms": [
+      "Approved Loan Amount",
+      "Decisioned Amount"
+    ],
+    "acronyms": [
+      "AA"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Approved Term",
+    "domain": "Origination",
+    "definition": "Approved loan duration in months determined by underwriting and may differ from requested term",
+    "table": "origination.DecisionDetails",
+    "column": "ApprovedTermMonths",
+    "synonyms": [
+      "Approved Tenor",
+      "Decisioned Term"
+    ],
+    "acronyms": [
+      "ATM"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Approved APR",
+    "domain": "Origination",
+    "definition": "Approved annual percentage rate determined by credit profile, typically ranges from 4.99% to 24.99%",
+    "table": "origination.DecisionDetails",
+    "column": "ApprovedAPR",
+    "synonyms": [
+      "Approved Rate",
+      "Approved Annual Percentage Rate"
+    ],
+    "acronyms": [
+      "AAPR"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Tier Code",
+    "domain": "Origination",
+    "definition": "Risk tier classification: TIER1 (excellent credit), TIER2 (good), TIER3 (fair), TIER4 (subprime), TIER5 (deep subprime)",
+    "table": "origination.DecisionDetails",
+    "column": "TierCode",
+    "synonyms": [
+      "Risk Tier",
+      "Credit Tier Code"
+    ],
+    "acronyms": [
+      "TC"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Funded Loan",
+    "domain": "Origination",
+    "definition": "Credit application that has been approved and converted to active loan contract with funds disbursed",
+    "table": "origination.Applications",
+    "column": "FundingStatus",
+    "synonyms": [
+      "Booked Loan",
+      "Disbursed Loan"
+    ],
+    "acronyms": [
+      "FL"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Loan",
+    "domain": "Servicing",
+    "definition": "Active vehicle financing agreement representing funded credit obligation with ongoing payment and interest accrual",
+    "table": "servicing.Loans",
+    "column": "LoanID",
+    "synonyms": [
+      "Auto Loan",
+      "Vehicle Loan"
+    ],
+    "acronyms": [
+      "LN"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Loan Number",
+    "domain": "Servicing",
+    "definition": "Business key identifier for loan account (e.g., LN-2024-000001) used in all customer and payment communication",
+    "table": "servicing.Loans",
+    "column": "LoanNumber",
+    "synonyms": [
+      "Account Number",
+      "Contract Number"
+    ],
+    "acronyms": [
+      "LNUM"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Loan Status",
+    "domain": "Servicing",
+    "definition": "Current lifecycle state of funded loan: Active, Deferred, Modified, PaidOff, ChargedOff, Repossessed, InBankruptcy",
+    "table": "servicing.Loans",
+    "column": "LoanStatus",
+    "synonyms": [
+      "Account Status",
+      "Contract Status"
+    ],
+    "acronyms": [
+      "LS"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Days Past Due (DPD)",
+    "domain": "Servicing",
+    "definition": "Current number of calendar days a scheduled payment remains unpaid beyond the contractual due date",
+    "table": "servicing.Loans",
+    "column": "DaysPastDue",
+    "synonyms": [
+      "Delinquency Days",
+      "Past Due Days",
+      "Days Past Due"
+    ],
+    "acronyms": [
+      "DPD"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Delinquency Days (DPD)",
+    "domain": "Collections",
+    "definition": "Number of calendar days a scheduled loan payment remains unpaid after the contractual due date and used for delinquency treatment",
+    "table": "collections.CollectionAccounts",
+    "column": "DaysPastDue",
+    "synonyms": [
+      "Days Past Due",
+      "Past Due Days",
+      "Delinquency Days"
+    ],
+    "acronyms": [
+      "DPD"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Principal Balance",
+    "domain": "Servicing",
+    "definition": "Outstanding loan amount excluding accrued interest and fees; decreases with each principal payment",
+    "table": "servicing.Loans",
+    "column": "CurrentPrincipalBalance",
+    "synonyms": [
+      "Outstanding Principal",
+      "Remaining Principal"
+    ],
+    "acronyms": [
+      "PBAL"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Original Principal",
+    "domain": "Servicing",
+    "definition": "Initial funded amount at loan origination before any principal payments have been made",
+    "table": "servicing.Loans",
+    "column": "OriginalPrincipal",
+    "synonyms": [
+      "Original Amount Financed",
+      "Booked Principal"
+    ],
+    "acronyms": [
+      "OP"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Annual Percentage Rate (APR)",
+    "domain": "Servicing",
+    "definition": "Current yearly cost of loan including interest and all fees expressed as percentage of principal",
+    "table": "servicing.Loans",
+    "column": "CurrentAPR",
+    "synonyms": [
+      "Interest Rate APR",
+      "Contract APR",
+      "Annual Percentage Rate"
+    ],
+    "acronyms": [
+      "APR"
+    ],
+    "kpiFormula": "((Interest + Fees) / Principal) / Term (years)"
+  },
+  {
+    "name": "Monthly Payment",
+    "domain": "Servicing",
+    "definition": "Regular scheduled installment amount due each billing cycle, typically first-of-month or mid-month",
+    "table": "servicing.Loans",
+    "column": "CurrentMonthlyPayment",
+    "synonyms": [
+      "Installment Amount",
+      "Scheduled Payment"
+    ],
+    "acronyms": [
+      "PMT"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Maturity Date",
+    "domain": "Servicing",
+    "definition": "Scheduled final payment date when loan becomes fully paid and obligation terminates",
+    "table": "servicing.Loans",
+    "column": "MaturityDate",
+    "synonyms": [
+      "Final Due Date",
+      "Loan Maturity"
+    ],
+    "acronyms": [
+      "MATDT"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Next Payment Due Date",
+    "domain": "Servicing",
+    "definition": "Calendar date of the next scheduled payment based on amortization schedule",
+    "table": "servicing.Loans",
+    "column": "NextPaymentDueDate",
+    "synonyms": [
+      "Next Due Date",
+      "Upcoming Payment Date"
+    ],
+    "acronyms": [
+      "NPDD"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Last Payment Date",
+    "domain": "Servicing",
+    "definition": "Most recent date a payment was received and posted to the loan account",
+    "table": "servicing.Loans",
+    "column": "LastPaymentDate",
+    "synonyms": [
+      "Most Recent Payment Date",
+      "Latest Payment Date"
+    ],
+    "acronyms": [
+      "LPD"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Accrued Interest",
+    "domain": "Servicing",
+    "definition": "Interest earned on outstanding principal but not yet collected or paid, accumulates daily",
+    "table": "servicing.Loans",
+    "column": "AccruedInterest",
+    "synonyms": [
+      "Earned Interest",
+      "Interest Accrual"
+    ],
+    "acronyms": [
+      "AI"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Amount Past Due",
+    "domain": "Servicing",
+    "definition": "Dollar value of payments and fees overdue beyond contractual due date",
+    "table": "servicing.Loans",
+    "column": "AmountPastDue",
+    "synonyms": [
+      "Past Due Amount",
+      "Overdue Amount"
+    ],
+    "acronyms": [
+      "APD"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Amortization Schedule",
+    "domain": "Servicing",
+    "definition": "Payment-by-payment breakdown showing scheduled amount, principal portion, interest portion, and remaining balance",
+    "table": "servicing.AmortizationSchedule",
+    "column": "ScheduleID",
+    "synonyms": [
+      "Payment Schedule",
+      "Amortization Table"
+    ],
+    "acronyms": [
+      "AMORT"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Auto Pay",
+    "domain": "Servicing",
+    "definition": "Automatic recurring payment enrollment using stored payment method that processes without customer intervention",
+    "table": "servicing.Loans",
+    "column": "AutoPayEnrolled",
+    "synonyms": [
+      "Autopay",
+      "Automatic Debit"
+    ],
+    "acronyms": [
+      "AUTOPAY"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Account Statement",
+    "domain": "Servicing",
+    "definition": "Monthly billing document sent to customer showing opening balance, payments, interest, fees, and closing balance",
+    "table": "servicing.AccountStatements",
+    "column": "StatementID",
+    "synonyms": [
+      "Billing Statement",
+      "Loan Statement"
+    ],
+    "acronyms": [
+      "ASTMT"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Transaction",
+    "domain": "Servicing",
+    "definition": "Individual financial event posted to loan account including payments, reversals, late fees, and adjustments",
+    "table": "servicing.Transactions",
+    "column": "TransactionID",
+    "synonyms": [
+      "Account Transaction",
+      "Posting"
+    ],
+    "acronyms": [
+      "TXN"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Payment Method",
+    "domain": "Servicing",
+    "definition": "Means of remitting payment: ACH (bank transfer), Check, Online Portal, Phone, Cashier, Money Order, Wire",
+    "table": "servicing.Transactions",
+    "column": "PaymentMethod",
+    "synonyms": [
+      "Payment Type",
+      "Tender Type"
+    ],
+    "acronyms": [
+      "PM"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Insurance Policy",
+    "domain": "Servicing",
+    "definition": "Optional protective coverage product attached to loan: GAP insurance, CPI, MBI, Credit Life, or Credit Disability",
+    "table": "servicing.InsurancePolicies",
+    "column": "PolicyID",
+    "synonyms": [
+      "Collateral Insurance",
+      "Vehicle Insurance Policy"
+    ],
+    "acronyms": [
+      "IP"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Collection Account",
+    "domain": "Collections",
+    "definition": "Loan account flagged for delinquent treatment and assigned to collections department for recovery action",
+    "table": "collections.CollectionAccounts",
+    "column": "CollectionAccountID",
+    "synonyms": [
+      "Collections Account",
+      "Delinquent Account"
+    ],
+    "acronyms": [
+      "COLLACCT"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Collection Status",
+    "domain": "Collections",
+    "definition": "Current state of delinquent account in collections process: Active, Resolved, Repossessed, Bankruptcy, ChargedOff, PaidInFull",
+    "table": "collections.CollectionAccounts",
+    "column": "CollectionStatus",
+    "synonyms": [
+      "Collections Status",
+      "Recovery Status"
+    ],
+    "acronyms": [
+      "COLLST"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Collection Agent",
+    "domain": "Collections",
+    "definition": "Collections department employee responsible for contacting, negotiating, and resolving delinquent customer accounts",
+    "table": "collections.CollectionAgents",
+    "column": "AgentID",
+    "synonyms": [
+      "Collector",
+      "Collections Representative"
+    ],
+    "acronyms": [
+      "CAGT"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Collection Queue",
+    "domain": "Collections",
+    "definition": "Work bucket segmenting delinquent accounts by DPD range and collection strategy: EARLY-30, MID-60, LATE-90, LEGAL, SKIP",
+    "table": "collections.CollectionQueues",
+    "column": "QueueID",
+    "synonyms": [
+      "Work Queue",
+      "Collections Worklist"
+    ],
+    "acronyms": [
+      "CQ"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Delinquency Bucket",
+    "domain": "Collections",
+    "definition": "Account age classification ranges: Early (1-29 DPD), 30-Day (30-59 DPD), 60-Day (60-89 DPD), 90-Day (90-119 DPD), 120+ (pre-chargeoff)",
+    "table": "collections.CollectionQueues",
+    "column": "BucketRangeMin",
+    "synonyms": [
+      "DPD Bucket",
+      "Aging Bucket"
+    ],
+    "acronyms": [
+      "DBKT"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Contact Attempt",
+    "domain": "Collections",
+    "definition": "Single outbound or inbound communication event logged with delinquent account holder including method and result",
+    "table": "collections.ContactAttempts",
+    "column": "ContactAttemptID",
+    "synonyms": [
+      "Outreach Attempt",
+      "Collection Contact Attempt"
+    ],
+    "acronyms": [
+      "CA"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Right Party Contact",
+    "domain": "Collections",
+    "definition": "Successful communication confirming identity of actual borrower or legally responsible party obligated on debt",
+    "table": "collections.ContactAttempts",
+    "column": "IsRightPartyContact",
+    "synonyms": [
+      "RPC Contact",
+      "Verified Party Contact"
+    ],
+    "acronyms": [
+      "RPC"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Promise to Pay (PTP)",
+    "domain": "Collections",
+    "definition": "Customer verbal or written commitment to pay specified amount by specific date; may include payment arrangement",
+    "table": "collections.PromiseToPay",
+    "column": "PromiseID",
+    "synonyms": [
+      "Payment Promise",
+      "PTP Arrangement",
+      "Promise to Pay"
+    ],
+    "acronyms": [
+      "PTP"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Promise to Pay Commitment (PTP)",
+    "domain": "Collections",
+    "definition": "Borrower commitment to make a specified payment by an agreed date as part of delinquency resolution or payment arrangement",
+    "table": "collections.PromiseToPay",
+    "column": "PromiseID",
+    "synonyms": [
+      "Promise to Pay",
+      "PTP Commitment",
+      "Promise Commitment",
+      "Promise to Pay Commitment"
+    ],
+    "acronyms": [
+      "PTP",
+      "PTPC"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Skip Trace",
+    "domain": "Collections",
+    "definition": "Investigation process locating debtor who has changed address, phone, or employment to continue collection efforts",
+    "table": "collections.CollectionAccounts",
+    "column": "IsInSkipTrace",
+    "synonyms": [
+      "Locator Activity",
+      "Borrower Locate"
+    ],
+    "acronyms": [
+      "ST"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Account Dispute",
+    "domain": "Collections",
+    "definition": "Customer claim challenging accuracy, validity, or collectability of the amount owed or collection activity",
+    "table": "collections.CollectionAccounts",
+    "column": "IsDisputed",
+    "synonyms": [
+      "Customer Dispute",
+      "Loan Dispute"
+    ],
+    "acronyms": [
+      "ADSP"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Current Annual Percentage Rate (APR)",
+    "domain": "Servicing",
+    "definition": "Current annualized cost of the loan including interest and fee components expressed as a percentage of outstanding principal",
+    "table": "servicing.Loans",
+    "column": "CurrentAPR",
+    "synonyms": [
+      "Annual Percentage Rate",
+      "Current APR",
+      "Active APR",
+      "Current Annual Percentage Rate"
+    ],
+    "acronyms": [
+      "APR",
+      "CAPR"
+    ],
+    "kpiFormula": "((Remaining Interest + Fees) / Current Principal) / Remaining Term"
+  },
+  {
+    "name": "Chargeoff",
+    "domain": "Chargeoff",
+    "definition": "Accounting action moving delinquent loan to loss-recovery treatment, typically initiated at 120+ days past due",
+    "table": "chargeoff.ChargeoffAccounts",
+    "column": "ChargeoffAccountID",
+    "synonyms": [
+      "Charge-Off",
+      "Charged Off Account"
+    ],
+    "acronyms": [
+      "CO"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Chargeoff Date",
+    "domain": "Chargeoff",
+    "definition": "Specific date loan was officially moved to loss treatment and written off as uncollectible receivable",
+    "table": "chargeoff.ChargeoffAccounts",
+    "column": "ChargeoffDate",
+    "synonyms": [
+      "Charge-Off Date",
+      "Write-Off Date"
+    ],
+    "acronyms": [
+      "CODT"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Chargeoff Reason",
+    "domain": "Chargeoff",
+    "definition": "Cause of write-off: Extended Delinquency (120+ DPD), Bankruptcy, Repossession, Fraud, or Other",
+    "table": "chargeoff.ChargeoffAccounts",
+    "column": "ChargeoffReason",
+    "synonyms": [
+      "Charge-Off Reason Code",
+      "Write-Off Reason"
+    ],
+    "acronyms": [
+      "CORE"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Recovery Vendor",
+    "domain": "Chargeoff",
+    "definition": "Third-party collection agency, debt buyer, or legal firm retained to recover charged-off debt post-write-off",
+    "table": "chargeoff.RecoveryVendors",
+    "column": "VendorID",
+    "synonyms": [
+      "Recovery Agency",
+      "Collections Vendor"
+    ],
+    "acronyms": [
+      "RV"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Recovery Amount",
+    "domain": "Chargeoff",
+    "definition": "Cash successfully collected against written-off debt post-chargeoff through recovery vendor efforts",
+    "table": "chargeoff.RecoveryTransactions",
+    "column": "RecoveryAmount",
+    "synonyms": [
+      "Recovered Amount",
+      "Recovery Proceeds"
+    ],
+    "acronyms": [
+      "RA"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Deficiency",
+    "domain": "Chargeoff",
+    "definition": "Remaining loan balance after vehicle auction proceeds and all recovery costs have been deducted",
+    "table": "chargeoff.ChargeoffAccounts",
+    "column": "Deficiency",
+    "synonyms": [
+      "Deficiency Balance",
+      "Remaining Deficiency"
+    ],
+    "acronyms": [
+      "DEF"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Repossession",
+    "domain": "Repossession",
+    "definition": "Creditor action taking physical possession of collateral vehicle from borrower, typically after 60-90 DPD",
+    "table": "repossession.RepossessionAccounts",
+    "column": "RepossessionAccountID",
+    "synonyms": [
+      "Vehicle Repossession",
+      "Repo Event"
+    ],
+    "acronyms": [
+      "REPO"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Repo Status",
+    "domain": "Repossession",
+    "definition": "Current stage of repossession process: Authorized, In Progress, Completed, Failed, Redeemed, Auctioned",
+    "table": "repossession.RepossessionAccounts",
+    "column": "RepoStatus",
+    "synonyms": [
+      "Repossession Status",
+      "Repo Lifecycle Status"
+    ],
+    "acronyms": [
+      "RSTAT"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Repossession Agency",
+    "domain": "Repossession",
+    "definition": "Licensed third-party contractor authorized and bonded to recover collateral vehicles under state repossession laws",
+    "table": "repossession.RepoAgencies",
+    "column": "AgencyID",
+    "synonyms": [
+      "Repo Vendor",
+      "Repossession Vendor"
+    ],
+    "acronyms": [
+      "RAGY"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Storage Facility",
+    "domain": "Repossession",
+    "definition": "Licensed towing and storage lot where repossessed vehicles are held pending redemption or auction",
+    "table": "repossession.StorageFacilities",
+    "column": "FacilityID",
+    "synonyms": [
+      "Impound Lot",
+      "Vehicle Storage Lot"
+    ],
+    "acronyms": [
+      "SF"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Auction Proceeds",
+    "domain": "Repossession",
+    "definition": "Gross cash received from third-party vehicle auction sale before deduction of towing, storage, and sale costs",
+    "table": "repossession.AuctionResults",
+    "column": "GrossProceeds",
+    "synonyms": [
+      "Auction Sale Proceeds",
+      "Sale Proceeds"
+    ],
+    "acronyms": [
+      "APROC"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Net Auction Proceeds",
+    "domain": "Repossession",
+    "definition": "Cash remaining after third-party vehicle auction and deduction of all towing, storage, sale, and related costs",
+    "table": "repossession.AuctionResults",
+    "column": "NetProceeds",
+    "synonyms": [
+      "Net Sale Proceeds",
+      "Post-Cost Auction Proceeds"
+    ],
+    "acronyms": [
+      "NAP"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Redemption Right",
+    "domain": "Repossession",
+    "definition": "Customer legal ability to recover repossessed vehicle by paying full outstanding balance and redemption fees",
+    "table": "repossession.RepossessionAccounts",
+    "column": "RedemptionEligible",
+    "synonyms": [
+      "Right of Redemption",
+      "Borrower Redemption Right"
+    ],
+    "acronyms": [
+      "RR"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Bankruptcy Filing",
+    "domain": "Bankruptcy",
+    "definition": "Court petition by debtor seeking relief from debt obligations and establishment of creditor payment plan",
+    "table": "bankruptcy.BankruptcyAccounts",
+    "column": "BankruptcyAccountID",
+    "synonyms": [
+      "BK Filing",
+      "Bankruptcy Petition"
+    ],
+    "acronyms": [
+      "BKF"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Bankruptcy Chapter",
+    "domain": "Bankruptcy",
+    "definition": "Type of bankruptcy protection: Chapter 7 (liquidation of assets) or Chapter 13 (reorganization with repayment plan)",
+    "table": "bankruptcy.BankruptcyAccounts",
+    "column": "Chapter",
+    "synonyms": [
+      "BK Chapter",
+      "Chapter Type"
+    ],
+    "acronyms": [
+      "BKC"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Filing Date",
+    "domain": "Bankruptcy",
+    "definition": "Date bankruptcy petition was officially filed with court, initiating the bankruptcy estate and stay",
+    "table": "bankruptcy.BankruptcyAccounts",
+    "column": "FilingDate",
+    "synonyms": [
+      "Petition Date",
+      "Case Filing Date"
+    ],
+    "acronyms": [
+      "FDT"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Automatic Stay",
+    "domain": "Bankruptcy",
+    "definition": "Court injunction that immediately halts all collection activities and debt recovery efforts upon bankruptcy filing",
+    "table": "bankruptcy.BankruptcyAccounts",
+    "column": "AutomaticStayDate",
+    "synonyms": [
+      "Bankruptcy Stay",
+      "Stay Protection"
+    ],
+    "acronyms": [
+      "AS"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Proof of Claim",
+    "domain": "Bankruptcy",
+    "definition": "Creditor submission to bankruptcy court documenting claim amount, basis, and priority for debt recovery consideration",
+    "table": "bankruptcy.ProofOfClaim",
+    "column": "ClaimID",
+    "synonyms": [
+      "POC",
+      "Claim Filing"
+    ],
+    "acronyms": [
+      "POC"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Discharge",
+    "domain": "Bankruptcy",
+    "definition": "Court order releasing debtor from personal liability for dischargeable debts, typically after 3-5 year plan completion",
+    "table": "bankruptcy.BankruptcyAccounts",
+    "column": "DischargeDate",
+    "synonyms": [
+      "Bankruptcy Discharge",
+      "Debt Discharge"
+    ],
+    "acronyms": [
+      "DSCH"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Assets Under Management (AUM)",
+    "domain": "Portfolio Analytics",
+    "definition": "Total outstanding portfolio balance as of a reporting snapshot date across all active loans and receivables under management",
+    "table": "portfolio.MonthEndSnapshots",
+    "column": "TotalPortfolioBalance",
+    "synonyms": [
+      "Portfolio Balance",
+      "Managed Assets",
+      "Portfolio Assets Under Management",
+      "Assets Under Management"
+    ],
+    "acronyms": [
+      "AUM"
+    ],
+    "kpiFormula": "SUM(Current Principal Balance of All Active Loans)"
+  },
+  {
+    "name": "Month-End Snapshot",
+    "domain": "Portfolio Analytics",
+    "definition": "Point-in-time portfolio measurement taken at the close of the reporting month and used for balance, risk, and concentration reporting",
+    "table": "portfolio.MonthEndSnapshots",
+    "column": "SnapshotDate",
+    "synonyms": [
+      "Month End Snapshot",
+      "EOM Snapshot"
+    ],
+    "acronyms": [
+      "MES"
+    ],
+    "kpiFormula": "Point-in-time portfolio snapshot at close of calendar month"
+  },
+  {
+    "name": "Origination Volume Count",
+    "domain": "Origination Analytics",
+    "definition": "Number of newly booked or funded originations within a reporting period, typically measured by day, month, or quarter",
+    "table": "origination.OriginationPerformance",
+    "column": "FundedLoanCount",
+    "synonyms": [
+      "Fundings Count",
+      "Booking Count"
+    ],
+    "acronyms": [
+      "OVC"
+    ],
+    "kpiFormula": "COUNT(Loans with Status = Funded) for reporting period"
+  },
+  {
+    "name": "Origination Volume Dollar Amount",
+    "domain": "Origination Analytics",
+    "definition": "Total dollar amount of loans funded within a reporting period, used to measure origination production in currency terms",
+    "table": "origination.OriginationPerformance",
+    "column": "FundedAmount",
+    "synonyms": [
+      "Fundings Volume",
+      "Booked Amount Volume"
+    ],
+    "acronyms": [
+      "OVDA"
+    ],
+    "kpiFormula": "SUM(Approved Loan Amounts) for reporting period"
+  },
+  {
+    "name": "Origination Channel",
+    "domain": "Origination Analytics",
+    "definition": "Source channel through which a loan application or funded origination was acquired, such as dealer, direct, or captive",
+    "table": "origination.Applications",
+    "column": "OriginationChannel",
+    "synonyms": [
+      "Acquisition Channel",
+      "Source Channel"
+    ],
+    "acronyms": [
+      "OC"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Quarter-over-Quarter Growth",
+    "domain": "Portfolio Analytics",
+    "definition": "Percentage change between the current quarter and the immediately preceding quarter for a given portfolio or origination metric",
+    "table": "analytics.TimeSeriesMetrics",
+    "column": "QoQGrowthRate",
+    "acronyms": [
+      "QOQ"
+    ],
+    "synonyms": [
+      "QoQ Growth",
+      "Sequential Quarterly Growth",
+      "Quarter over Quarter Growth"
+    ],
+    "kpiFormula": "((Current Quarter Value - Prior Quarter Value) / Prior Quarter Value) × 100"
+  },
+  {
+    "name": "Annualized Net Charge-Off Rate",
+    "domain": "Chargeoff Analytics",
+    "definition": "Annualized net charge-offs divided by average managed receivables for the measurement period, after applying recoveries against gross charge-offs",
+    "table": "chargeoff.PortfolioLossMetrics",
+    "column": "AnnualizedNetChargeOffRate",
+    "acronyms": [
+      "NCO RATE",
+      "ANCO"
+    ],
+    "synonyms": [
+      "Annualized NCO Rate",
+      "Net Charge-Off Rate Annualized",
+      "Annualized Net Charge Off Rate"
+    ],
+    "kpiFormula": "(Net Charge-offs / Average Portfolio Balance) × 100"
+  },
+  {
+    "name": "Gross Charge-Off",
+    "domain": "Chargeoff Analytics",
+    "definition": "Total dollar amount written off before recoveries are applied during the reporting period",
+    "table": "chargeoff.PortfolioLossMetrics",
+    "column": "GrossChargeOffAmount",
+    "synonyms": [
+      "Gross Chargeoff Amount",
+      "Total Charge-Off",
+      "Gross Charge Off"
+    ],
+    "acronyms": [
+      "GCO"
+    ],
+    "kpiFormula": "SUM(Principal Balance of Accounts Moved to Chargeoff)"
+  },
+  {
+    "name": "Total Recoveries",
+    "domain": "Chargeoff Analytics",
+    "definition": "Aggregate cash recoveries collected on previously charged-off accounts during the reporting period",
+    "table": "chargeoff.PortfolioLossMetrics",
+    "column": "TotalRecoveriesAmount",
+    "synonyms": [
+      "Aggregate Recoveries",
+      "Recovery Total"
+    ],
+    "acronyms": [
+      "TR"
+    ],
+    "kpiFormula": "SUM(Cash Recovered on Charged-off Accounts)"
+  },
+  {
+    "name": "Net Loss",
+    "domain": "Chargeoff Analytics",
+    "definition": "Gross charge-offs less total recoveries for the reporting period, representing realized credit loss in dollars",
+    "table": "chargeoff.PortfolioLossMetrics",
+    "column": "NetLossAmount",
+    "synonyms": [
+      "Net Credit Loss",
+      "Realized Net Loss"
+    ],
+    "acronyms": [
+      "NL"
+    ],
+    "kpiFormula": "Gross Charge-offs - Total Recoveries"
+  },
+  {
+    "name": "Loss Severity",
+    "domain": "Chargeoff Analytics",
+    "definition": "Percentage of exposure lost after repossession proceeds, recoveries, and other offsets have been applied to a defaulted account",
+    "table": "chargeoff.PortfolioLossMetrics",
+    "column": "LossSeverityRate",
+    "synonyms": [
+      "Severity Rate",
+      "Loss Given Default Proxy"
+    ],
+    "acronyms": [
+      "LSV"
+    ],
+    "kpiFormula": "(Net Loss / Original Principal of Charged-off Loans) × 100"
+  },
+  {
+    "name": "Vehicle Condition",
+    "domain": "Collateral",
+    "definition": "Classification of financed vehicle inventory as new or used for pricing, underwriting, and loss analysis purposes",
+    "table": "origination.Vehicles",
+    "column": "VehicleCondition",
+    "synonyms": [
+      "Collateral Condition",
+      "Vehicle Grade"
+    ],
+    "acronyms": [
+      "VC"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "CECL Forecast Run",
+    "domain": "CECL",
+    "definition": "A completed expected credit loss model execution using a defined as-of date, segmentation logic, and scenario assumptions",
+    "table": "risk.CECLForecastRuns",
+    "column": "ForecastRunID",
+    "acronyms": [
+      "CECL"
+    ],
+    "synonyms": [
+      "CECL Model Run",
+      "Allowance Forecast Run"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Expected Credit Loss (ECL)",
+    "domain": "CECL",
+    "definition": "Modeled estimate of lifetime credit loss on the portfolio or segment under a given CECL scenario assumption",
+    "table": "risk.CECLForecastRuns",
+    "column": "ExpectedCreditLoss",
+    "acronyms": [
+      "ECL"
+    ],
+    "synonyms": [
+      "ECL",
+      "Projected Credit Loss",
+      "Expected Credit Loss"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Reserve Coverage Ratio",
+    "domain": "CECL",
+    "definition": "Allowance or reserve amount divided by the relevant exposure base, used to measure coverage of expected credit losses",
+    "table": "risk.CECLForecastRuns",
+    "column": "ReserveCoverageRatio",
+    "synonyms": [
+      "Allowance Coverage Ratio",
+      "Coverage Ratio"
+    ],
+    "acronyms": [
+      "RCR"
+    ],
+    "kpiFormula": "CECL Allowance / Expected Credit Loss (ECL)"
+  },
+  {
+    "name": "Macroeconomic Scenario",
+    "domain": "CECL",
+    "definition": "Economic assumption set used in CECL forecasting, typically base, adverse, or severely adverse",
+    "table": "risk.CECLForecastRuns",
+    "column": "ScenarioName",
+    "synonyms": [
+      "Macro Scenario",
+      "Economic Scenario"
+    ],
+    "acronyms": [
+      "MESCN"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Scenario Lift",
+    "domain": "CECL",
+    "definition": "Incremental expected credit loss increase of an adverse scenario relative to the base scenario for the same forecast run",
+    "table": "risk.CECLForecastRuns",
+    "column": "ScenarioLiftAmount",
+    "synonyms": [
+      "Scenario Uplift",
+      "Stress Lift"
+    ],
+    "acronyms": [
+      "SL"
+    ],
+    "kpiFormula": "ECL(Adverse Scenario) - ECL(Base Scenario)"
+  },
+  {
+    "name": "30-Day Delinquency Rate",
+    "domain": "Collections Analytics",
+    "definition": "Percentage of portfolio balance or account count that is 30 to 59 days past due at the reporting date",
+    "table": "collections.DelinquencyMetrics",
+    "column": "Delinquency30Rate",
+    "synonyms": [
+      "30+ DPD Rate",
+      "Thirty Day Delinquency Rate",
+      "30 Day Delinquency Rate"
+    ],
+    "acronyms": [
+      "D30"
+    ],
+    "kpiFormula": "(30-59 DPD Portfolio Balance / Total Portfolio Balance) × 100"
+  },
+  {
+    "name": "60-Day Delinquency Rate",
+    "domain": "Collections Analytics",
+    "definition": "Percentage of portfolio balance or account count that is 60 to 89 days past due at the reporting date",
+    "table": "collections.DelinquencyMetrics",
+    "column": "Delinquency60Rate",
+    "synonyms": [
+      "60+ DPD Rate",
+      "Sixty Day Delinquency Rate",
+      "60 Day Delinquency Rate"
+    ],
+    "acronyms": [
+      "D60"
+    ],
+    "kpiFormula": "(60-89 DPD Portfolio Balance / Total Portfolio Balance) × 100"
+  },
+  {
+    "name": "90-Day Delinquency Rate",
+    "domain": "Collections Analytics",
+    "definition": "Percentage of portfolio balance or account count that is 90 or more days past due at the reporting date",
+    "table": "collections.DelinquencyMetrics",
+    "column": "Delinquency90Rate",
+    "synonyms": [
+      "90+ DPD Rate",
+      "Ninety Day Delinquency Rate",
+      "90 Day Delinquency Rate"
+    ],
+    "acronyms": [
+      "D90"
+    ],
+    "kpiFormula": "(90+ DPD Portfolio Balance / Total Portfolio Balance) × 100"
+  },
+  {
+    "name": "Origination Vintage Year",
+    "domain": "Origination Analytics",
+    "definition": "Calendar or fiscal year in which a loan was originated, used for cohort performance analysis over time",
+    "table": "servicing.Loans",
+    "column": "OriginationVintageYear",
+    "synonyms": [
+      "Vintage Year",
+      "Booking Vintage Year"
+    ],
+    "acronyms": [
+      "OVY"
+    ],
+    "kpiFormula": "YEAR(Date Loan Was Funded)"
+  },
+  {
+    "name": "Cumulative Net Loss Rate",
+    "domain": "Chargeoff Analytics",
+    "definition": "Net losses accumulated to date for a vintage or segment divided by its original booked balance or exposure base",
+    "table": "chargeoff.VintageLossMetrics",
+    "column": "CumulativeNetLossRate",
+    "synonyms": [
+      "CNL Rate",
+      "Cumulative Loss Rate"
+    ],
+    "acronyms": [
+      "CNLR"
+    ],
+    "kpiFormula": "Cumulative Net Losses / Original Vintage Booked Balance"
+  },
+  {
+    "name": "Original Forecast",
+    "domain": "CECL",
+    "definition": "Initial modeled expectation or forecast baseline captured at booking or forecast inception for later actual-versus-forecast comparison",
+    "table": "risk.CECLVintageForecasts",
+    "column": "OriginalForecastValue",
+    "synonyms": [
+      "Baseline Forecast",
+      "Initial Forecast"
+    ],
+    "acronyms": [
+      "OF"
+    ],
+    "kpiFormula": null
+  },
+  {
+    "name": "Weighted Average Coupon (WAC)",
+    "domain": "Portfolio Analytics",
+    "definition": "Balance-weighted average contractual interest rate across the active portfolio at a reporting date",
+    "table": "portfolio.MonthEndSnapshots",
+    "column": "WeightedAverageCoupon",
+    "acronyms": [
+      "WAC"
+    ],
+    "synonyms": [
+      "WAC",
+      "Portfolio Weighted Coupon",
+      "Weighted Average Coupon"
+    ],
+    "kpiFormula": "SUM(Loan Balance × Annual Interest Rate) / Total Portfolio Balance"
+  },
+  {
+    "name": "Weighted Average FICO",
+    "domain": "Portfolio Analytics",
+    "definition": "Balance-weighted average borrower credit score across the active portfolio at a reporting date",
+    "table": "portfolio.MonthEndSnapshots",
+    "column": "WeightedAverageFICO",
+    "synonyms": [
+      "Average FICO",
+      "Portfolio Weighted FICO"
+    ],
+    "acronyms": [
+      "WAFICO"
+    ],
+    "kpiFormula": "SUM(Loan Balance × Borrower FICO Score) / Total Portfolio Balance"
+  },
+  {
+    "name": "State Concentration Share",
+    "domain": "Portfolio Analytics",
+    "definition": "Percentage of total portfolio balance attributable to borrowers or collateral located in a given state",
+    "table": "portfolio.ConcentrationMetrics",
+    "column": "StateBalanceShare",
+    "synonyms": [
+      "State Exposure Share",
+      "State Mix Share"
+    ],
+    "acronyms": [
+      "SCS"
+    ],
+    "kpiFormula": "(State Portfolio Balance / Total Portfolio Balance) × 100"
+  },
+  {
+    "name": "Credit Tier Concentration Share",
+    "domain": "Portfolio Analytics",
+    "definition": "Percentage of total portfolio balance attributable to a specific credit tier at a reporting date",
+    "table": "portfolio.ConcentrationMetrics",
+    "column": "CreditTierBalanceShare",
+    "synonyms": [
+      "Tier Concentration Share",
+      "Credit Tier Mix Share"
+    ],
+    "acronyms": [
+      "CTCS"
+    ],
+    "kpiFormula": "(Tier Portfolio Balance / Total Portfolio Balance) × 100"
+  }
+]
